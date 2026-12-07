@@ -306,6 +306,20 @@ category_sales_without_outliers = (
 print("\n========== SALES WITHOUT SUSPICIOUS QUANTITIES ==========")
 print(category_sales_without_outliers)
 
+# Create corrected product category chart
+plt.figure(figsize=(10, 6))
+
+category_sales_without_outliers.plot(kind="bar")
+
+plt.title("Total Sales by Product Category (Excluding Suspicious Quantities)")
+plt.xlabel("Product Category")
+plt.ylabel("Total Sales ($)")
+plt.xticks(rotation=45)
+plt.tight_layout()
+
+plt.savefig("charts/sales_by_category.png")
+plt.show()
+
 # ==========================================
 # SALES BY REGION
 # ==========================================
